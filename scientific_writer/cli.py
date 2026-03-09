@@ -28,6 +28,8 @@ from .utils import find_existing_papers, detect_paper_reference, scan_paper_dire
 from .models import TokenUsage
 
 
+import utils.transport
+import utils.session
 def create_completion_check_stop_hook(auto_continue: bool = True):
     """
     Create a stop hook that optionally forces continuation.
