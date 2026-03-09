@@ -31,15 +31,12 @@ env/
 uv.lock
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
 *~
 
 # Environment variables
-.env
-.env.local
 
 # Output directories
 paper_outputs/
@@ -66,3 +63,5 @@ Thumbs.db
 temp/
 tmp/
 figures/
+config.bat
+node_modules

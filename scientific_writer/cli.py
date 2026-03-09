@@ -28,6 +28,8 @@ from .utils import find_existing_papers, detect_paper_reference, scan_paper_dire
 from .models import TokenUsage
 
 
+import utils.transport
+import utils.session
 def create_completion_check_stop_hook(auto_continue: bool = True):
     """
     Create a stop hook that optionally forces continuation.
@@ -120,7 +122,7 @@ IMPORTANT - CONVERSATION CONTINUITY:
     # Configure agent options with stop hook for completion checking
     options = ClaudeAgentOptions(
         system_prompt=system_instructions,
-        model="claude-opus-4-6",
+        model="claude-sonnet-4-6",
         allowed_tools=["Read", "Write", "Edit", "Bash", "WebSearch", "research-lookup"],
         permission_mode="bypassPermissions",  # Execute immediately without approval prompts
         setting_sources=["project"],  # Load skills from project .claude directory
