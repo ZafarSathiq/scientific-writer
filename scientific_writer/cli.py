@@ -550,6 +550,8 @@ def _print_help():
 def cli_main():
     """Entry point for the CLI script."""
     import argparse
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="Scientific Writer CLI")
     parser.add_argument("--model", default="claude-sonnet-4-6", help="Model to use (e.g., claude-sonnet-4-6, gemini-1.5-flash, gemini-2.0-flash-exp)")
     parser.add_argument("--track-usage", action="store_true", help="Track token usage")
